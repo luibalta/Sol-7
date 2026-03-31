@@ -1,0 +1,149 @@
+#EXTM3U 
+#EXTINF:-1, SKY LA LIGA
+http://45.238.30.42:5050/play/a07s
+#EXTINF:-1, SKY LA LIGA
+http://magmaplayer.com/stream/m3u8/ZwH0KmRjAmysZGxjYwR4Av44AP4kAmEsZGp0ZmR5/hls/1079.m3u8
+#EXTINF:-1, BEINSPORT XTRA Ñ
+https://aegis-cloudfront-1.tubi.video/01f6c149-449b-4248-8bda-2278799205ec/playlist.m3u8
+#EXTINF:-1, BEINSPORT 
+http://magmaplayer.com/stream/m3u8/BQxlKmxkKmRmZv4kBGRhZl40Ay8kAmDmZQp/hls/91.m3u8
+#EXTINF:-1,ONE 1
+http://185.132.134.159:80/one/index.m3u8
+#EXTINF:-1,ONE 2
+http://185.132.134.159:80/one2/index.m3u8
+#EXTINF:-1,Sport 1
+http://185.132.134.159:80/sport1/index.m3u8
+#EXTINF:-1,Sport 2
+http://185.132.134.159:80/sport2/index.m3u8
+#EXTINF:-1,Sport 3
+http://185.132.134.159:80/sport3/index.m3u8
+#EXTINF:-1,Sport 4
+http://185.132.134.159:80/sport4/index.m3u8
+#EXTINF:-1,Sport 5
+http://185.132.134.159:80/sport5/index.m3u8
+#EXTINF:-1,Sport 6
+http://185.132.134.159:80/sport6/index.m3u8
+#EXTINF:-1, ESPN 
+http://matrivagoweb.xyz:8080/mauri000/03031993/218972
+#EXTINF:-1, ESPN  OP2
+http://181.78.7.90:12500/play/a0ok/index.m3u8
+#EXTINF:-1, ESPN MX
+http://matrivagoweb.xyz:8080/mauri000/03031993/219012
+#EXTINF:-1, ESPN 2
+http://matrivagoweb.xyz:8080/mauri000/03031993/218970
+#EXTINF:-1, ESPN 2 OP2
+http://matrivagoweb.xyz:8080/mauri000/03031993/219011
+#EXTINF:-1, ESPN 2 OP3
+http://190.60.52.28:5001/play/a0c6/index.m3u8
+#EXTINF:-1, ESPN 3
+http://matrivagoweb.xyz:8080/mauri000/03031993/369621
+#EXTINF:-1, ESPN 3 MX
+http://matrivagoweb.xyz:8080/mauri000/03031993/382708
+#EXTINF:-1, ESPN PREMIUN 
+http://matrivagoweb.xyz:8080/mauri000/03031993/218999
+#EXTINF:-1, ESPN 4
+http://181.78.7.90:12500/play/a0n2/index.m3u8
+#EXTINF:-1, ESPN 5
+http://matrivagoweb.xyz:8080/mauri000/03031993/369623
+#EXTINF:-1, ESPN 6
+http://matrivagoweb.xyz:8080/mauri000/03031993/369619
+#EXTINF:-1, ESPN 7
+http://matrivagoweb.xyz:8080/mauri000/03031993/369624
+#EXTINF:-1, FOX SPORT AR
+http://matrivagoweb.xyz:8080/mauri000/03031993/52783
+#EXTINF:-1, FOX SPORT MX 
+http://185.56.109.251/FoxSport/playlist.m3u8
+#EXTINF:-1, FOX SPORT 2 MX 
+http://185.56.109.251/FoxSport2/playlist.m3u8
+#EXTINF:-1, FOX SPORT 3 MX 
+http://185.56.109.251/FoxSport3/playlist.m3u8
+#EXTINF:-1, FOX SPORT 3
+http://matrivagoweb.xyz:8080/mauri000/03031993/218974
+#EXTINF:-1, FOX SPORT PREMIUN
+http://matrivagoweb.xyz:8080/mauri000/03031993/66137
+#EXTINF:-1, TUDN MX
+http://185.56.109.251/Tudn/playlist.m3u8
+#EXTINF:-1, TUDN
+http://magmaplayer.com/stream/m3u8/ZGxlKmx1Zy8kAQthZwVlYwRmAP4kZmIsZGp0ZmZj/hls/952.m3u8
+#EXTINF:-1, DAZN 1 ESP
+http://matrivagoweb.xyz:8080/mauri000/03031993/67369
+#EXTINF:-1, DAZN ENG
+http://matrivagoweb.xyz:8080/mauri000/03031993/67371
+#EXTINF:-1, DAZN EVENTO 
+http://matrivagoweb.xyz:8080/mauri000/03031993/67370
+#EXTINF:-1, CLARO SPORT MX
+http://matrivagoweb.xyz:8080/mauri000/03031993/369840
+#EXTINF:-1, T Y C SPORT 
+http://matrivagoweb.xyz:8080/mauri000/03031993/52761
+#EXTINF:-1, TNT SPORT CHILE 
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+#EXTINF:-1, EVENTO
+http://matrivagoweb.xyz:8080/mauri000/03031993/388223
+#EXTINF:-1, EVENTO
+http://matrivagoweb.xyz:8080/mauri000/03031993/388224
+#EXTINF:-1, EVENTO
+http://matrivagoweb.xyz:8080/mauri000/03031993/388225
+#EXTINF:-1, EVENTO
+http://matrivagoweb.xyz:8080/mauri000/03031993/388226
+#EXTINF:-1, EVENTO VIX+
+http://matrivagoweb.xyz:8080/mauri000/03031993/381510
+#EXTINF:-1, ESPN 
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
+#EXTINF:-1, ESPN 2
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/88.m3u8
+#EXTINF:-1, ESPN 3
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/90.m3u8
+#EXTINF:-1, ESPN 4
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/91.m3u8
+#EXTINF:-1, ESPN 5
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/92.m3u8
+#EXTINF:-1, ESPN 6
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/25.m3u8
+#EXTINF:-1, ESPN 7
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/26.m3u8
+#EXTINF:-1, ESPN PREMIUN 
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+#EXTINF:-1, DIRECTV
+http://magmaplayer.com/stream/m3u8/BGpjKmZlAS8kZmthAGxhZwV2YwR2Zy8kAmHlZwt/hls/324.m3u8
+#EXTINF:-1, DIRECTV 2
+http://magmaplayer.com/stream/m3u8/BGpjKmZlAS8kZmthAGxhZwV2YwR2Zy8kAmHlZwt/hls/319.m3u8
+#EXTINF:-1, WIN SPORT 
+http://179.1.87.75:8098/play/a0he/index.m3u8
+#EXTINF:-1, WIN+ SPORT 
+http://190.60.52.28:5001/play/a0gs/index.m3u8
+#EXTINF:-1, NICA SPORT 
+http://45.238.30.42:5050/play/a065
+#EXTINF:-1, CANAL 6 NICARAGUA 
+http://45.238.30.42:5050/play/a05b/index.m3u8
+#EXTINF:-1, CANAL 5 MX
+http://185.56.109.253/Canal5/playlist.m3u8
+#EXTINF:-1, TIGO SPORT 
+http://45.238.30.42:5050/play/a06p/index.m3u8
+#EXTINF:-1, TIGO SPORT OP2
+http://45.238.30.42:5050/play/a06p
+#EXTINF:-1, RUSO 1
+http://cdntv.online/low/9mlxywika2/55.m3u8
+#EXTINF:-1, RUSO 2
+http://cdntv.online/low/9mlxywika2/56.m3u8
+#EXTINF:-1, RUSO 3
+http://cdntv.online/low/9mlxywika2/57.m3u8
+#EXTINF:-1, RUSO 4
+http://cdntv.online/low/9mlxywika2/47.m3u8
+#EXTINF:-1, RUSO 5
+http://cdntv.online/low/9mlxywika2/48.m3u8
+#EXTINF:-1, RUSO 6
+http://cdntv.online/low/9mlxywika2/49.m3u8
+#EXTINF:-1, RUSO 7
+http://cdntv.online/low/9mlxywika2/50.m3u8
+#EXTINF:-1, RUSO 8
+http://cdntv.online/low/9mlxywika2/51.m3u8
+#EXTINF:-1, RUSO 9
+http://cdntv.online/low/9mlxywika2/52.m3u8
+#EXTINF:-1, RUSO 10
+http://cdntv.online/low/9mlxywika2/53.m3u8
+#EXTINF:-1, RUSO 11
+http://cdntv.online/low/9mlxywika2/54.m3u8
+#EXTINF:-1, RUSO 12
+http://cdntv.online/low/9mlxywika2/59.m3u8
+#EXTINF:-1, 
+https://tvcn51.com/hls/cn51480.m3u8
